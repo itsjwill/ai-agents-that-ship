@@ -595,6 +595,7 @@ Add a label to a GitHub issue and it will plan, write code, and open a PR automa
 - [AI Legion](https://github.com/eumemic/ai-legion) - Early TypeScript multi-agent platform
 - [Automata](https://github.com/emrgnt-cmplxty/automata) - Project-context code generation
 - [BabyCommandAGI](https://github.com/saten-private/BabyCommandAGI) - CLI + LLM combination
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
